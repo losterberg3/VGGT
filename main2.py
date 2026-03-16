@@ -142,9 +142,6 @@ def main():
                     t = T[:3, 3]
                     q = R.from_matrix(T[:3, :3]).as_quat() 
                     
-                    # Apply the 3.64 scale here if you want them to match your other file
-                    # t = t * 3.64 
-                    
                     writer.writerow([f"{ts_val:.9f}", "P", t[0], t[1], t[2], q[0], q[1], q[2], q[3]])
 
                 # 2. Log Points (Type M)
